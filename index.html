@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA 6 Updates & News | Vice City Neon Hub</title>
+  <meta name="description" content="Daily GTA 6 updates, leaks, Rockstar Games news, Vice City map rumors, trailer analysis, and verified reports. Countdown to May 26, 2026.">
+  <meta name="keywords" content="GTA 6, GTA VI, GTA 6 news, GTA 6 leaks, Rockstar Games updates, Grand Theft Auto VI release date, Vice City map, GTA VI trailer">
+  <meta property="og:title" content="GTA 6 Updates & News" />
+  <meta property="og:description" content="All the latest GTA 6 news, leaks, and updates — plus a live countdown to May 26, 2026." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-github-username.github.io/gta6-site/" />
+  <meta property="og:image" content="assets/images/og-cover.jpg" />
+  <link rel="canonical" href="https://your-github-username.github.io/gta6-site/" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/countdown.js"></script>
+  <script defer src="assets/js/news.js"></script>
+  <script defer src="assets/js/search.js"></script>
+</head>
+<body>
+  <header class="site-header sticky">
+    <div class="logo">
+      <img src="assets/images/favicon.png" alt="GTA 6 Neon Logo" />
+      <span>Vice City Neon Hub</span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="news.html">News</a>
+      <a href="news.html#leaks">Leaks</a>
+      <a href="news.html#articles">Articles</a>
+      <a href="countdown.html">Countdown</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" role="banner" aria-label="GTA 6 Hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>GTA 6 Updates & News</h1>
+        <p>Verified reports, smart analysis, and curated leaks — all in one place.</p>
+        <div class="countdown" id="countdown"></div>
+        <a href="news.html" class="btn btn-primary">Read Latest News</a>
+      </div>
+    </section>
+
+    <section class="intro container">
+      <h2>About the Hype</h2>
+      <p>Grand Theft Auto VI brings a neon-soaked return to Vice City. We track every credible update and debunk the noise. Bookmark us for daily GTA 6 news, Rockstar Games announcements, map rumors, trailer breakdowns, and gameplay insights.</p>
+      <div class="suggested-names card">
+        <h3>SEO-Friendly Name Ideas</h3>
+        <ul>
+          <li>GTA6NewsHub.com</li>
+          <li>GTAVIUpdates.com</li>
+          <li>ViceCityReloaded.com</li>
+          <li>GTA6ReleaseWatch.com</li>
+          <li>RockstarVInews.com</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="latest-news container">
+      <div class="section-header">
+        <h2>Latest Headlines</h2>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="Search GTA 6 news, leaks, features..." aria-label="Search articles" />
+        </div>
+      </div>
+      <div id="newsGrid" class="grid"></div>
+      <div class="center">
+        <a href="news.html" class="btn">View all news</a>
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <div class="card">
+        <h2>Get GTA 6 Updates by Email</h2>
+        <p>No spam. Just major announcements and weekly roundups.</p>
+        <!-- Simple static newsletter capture (downloads a CSV locally) -->
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" required aria-label="Email" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="muted small">Tip: On GitHub Pages (no backend), this will download a CSV with your email. Replace later with your own provider (e.g., Buttondown, Mailchimp, or Formspree).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Vice City Neon Hub</h4>
+        <p>Your daily source for GTA 6 news, leaks, and analysis.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <ul>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="socials">
+          <a href="#" aria-label="Twitter">Twitter/X</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Vice City Neon Hub • Unofficial fan site. All trademarks belong to their owners.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA 6 News, Leaks & Articles | Vice City Neon Hub</title>
+  <meta name="description" content="GTA 6 breaking news, leaks, map rumors, and official Rockstar Games updates with analysis.">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script defer src="assets/js/news.js"></script>
+  <script defer src="assets/js/search.js"></script>
+</head>
+<body>
+  <header class="site-header sticky">
+    <div class="logo">
+      <img src="assets/images/favicon.png" alt="GTA 6 Neon Logo" />
+      <span>Vice City Neon Hub</span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="news.html" class="active">News</a>
+      <a href="#leaks">Leaks</a>
+      <a href="#articles">Articles</a>
+      <a href="countdown.html">Countdown</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="section-header">
+      <h1>Latest GTA 6 Updates</h1>
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Search articles..." aria-label="Search articles" />
+      </div>
+    </div>
+    <div id="newsGrid" class="grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Vice City Neon Hub</h4>
+        <p>Your daily source for GTA 6 news, leaks, and analysis.</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <ul>
+          <li><a href="sitemap.xml">Sitemap</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <div class="socials">
+          <a href="#" aria-label="Twitter">Twitter/X</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Vice City Neon Hub • Unofficial fan site.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
